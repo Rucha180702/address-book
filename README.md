@@ -22,7 +22,7 @@ Supports creating, reading, updating, and deleting addresses, plus proximity-bas
 
 ## Requirements
 
-- Python 3.11+
+- Python 3.9+
 
 ---
 
