@@ -62,7 +62,12 @@ uvicorn app.main:app --reload
 ```
 
 The API will be available at: `http://127.0.0.1:8000`
-Interactive docs (Swagger UI): `http://127.0.0.1:8000/docs`
+
+**To interact with the API, open the Swagger UI in your browser:**
+```
+http://127.0.0.1:8000/docs
+```
+Swagger UI lets you create, read, update, and delete addresses directly from the browser — no extra tools needed. Click any endpoint → "Try it out" → fill in the fields → "Execute".
 
 ---
 
